@@ -8,13 +8,13 @@
 {
   neovim-stable = {
     pname = "neovim-stable";
-    version = "v0.12.6";
+    version = "v0.12.7";
     src = fetchFromGitHub {
       owner = "neovim";
       repo = "neovim";
-      rev = "v0.12.6";
+      rev = "v0.12.7";
       fetchSubmodules = false;
-      sha256 = "sha256-lK1gbJyESMN3C/i8cyPFzzlJDYZHzEXugGhCwPVEbNk=";
+      sha256 = "sha256-KdOBWinLiOjmcWnHe6/3/1Uvz6OEX1c6DmoVNJ5NWDg=";
     };
   };
 }
